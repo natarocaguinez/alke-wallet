@@ -1,0 +1,55 @@
+/* Fondo general */
+body {
+    background-color: #f5f0ff;
+}
+
+/* Encabezados */
+h2 {
+    color: #5b2c87;
+    font-weight: bold;
+}
+
+/* Botones principales */
+.btn-primary {
+    background-color: #7b2cbf;
+    border-color: #7b2cbf;
+}
+
+.btn-primary:hover {
+    background-color: #5a189a;
+    border-color: #5a189a;
+}
+
+.saldo {
+    color: #312e81;
+}
+
+/* Botón éxito (depósito) */
+.btn-success {
+    background-color: #9d4edd;
+    border-color: #9d4edd;
+}
+
+.btn-success:hover {
+    background-color: #7b2cbf;
+    border-color: #7b2cbf;
+}
+
+/* Tarjetas y formularios */
+.card,
+form {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Campos de formulario */
+.form-control:focus {
+    border-color: #9d4edd;
+    box-shadow: 0 0 5px rgba(157, 78, 221, 0.5);
+}
+
+/* Lista de movimientos */
+.list-group-item {
+    border-left: 4px solid #9d4edd;
+}

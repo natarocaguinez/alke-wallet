@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviar Dinero</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+    <div class="container mt-5">
+        <div class="card p-4 shadow">
+            <h2 class="text-center">Enviar Dinero</h2>
+            <div class="mb-3">
+                <label>Buscar contacto</label>
+                <input type="text" id="buscarContacto" class="form-control">
+            </div>
+            <button type="button" id="btnBuscarContacto" class="btn btn-primary mb-3">
+                Buscar
+            </button>
+            <p id="resultadoBusqueda"></p>
+            <button type="button" id="btnMostrarContacto" class="btn btn-success">
+                Agregar nuevo contacto
+            </button>
+        </div>
+    </div>
+    <!-- Modal -->
+    <div class="modal fade" id="contacto">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4>Nuevo Contacto</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <input type="text" id="nombreContacto" class="form-control mb-3" placeholder="Nombre y apellido">
+                    <input type="text" id="cbuContacto" class="form-control mb-3" placeholder="Número de CBU">
+                    <input type="text" id="aliasContacto" class="form-control mb-3" placeholder="Alias">
+                    <input type="text" id="bancoContacto" class="form-control mb-3" placeholder="Nombre del banco">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" id="btnGuardarContacto" class="btn btn-success">
+                        Guardar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="card p-4 shadow mt-4">
+        <h4>Transferir</h4>
+        <select id="listaContactos" class="form-select mb-3">
+            <option value="">Seleccione un contacto</option>
+        </select>
+        <input type="number" id="montoEnviar" class="form-control mb-3" placeholder="Monto a enviar">
+        <button type="button" id="btnEnviarDinero" class="btn btn-primary" style="display: none;">
+            Enviar dinero
+        </button>
+        <div id="mensajeEnvio" class="mt-3">
+        </div>
+        <a href="menu.html" class="btn btn-secondary w-100 mt-3">
+            Volver al Menú Principal
+        </a>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
